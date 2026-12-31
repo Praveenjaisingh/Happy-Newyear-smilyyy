@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Magical New Year Journey 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<div id="loader"><div class="glow" aria-hidden="true"><span>🎁</span><i>✦</i><i>✧</i><i>✦</i></div><p>Sprinkling some magic for you... ✨</p><i class="bar"></i></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="sky"></canvas>
+<div id="floaters" aria-hidden="true"></div>
+<button id="mute" class="hidden" aria-label="Music on or off">🔊</button>
+
+<main>
+<section id="page1" class="page active">
+  <div class="card">
+    <div class="orbit"><span class="hero">🎁</span><em>🦋</em><em>🌸</em><em>✨</em></div>
+    <h1>A New Year Surprise Awaits</h1>
+    <p class="type" data-text="A brand-new year is waiting for you, filled with happiness, beautiful memories, unexpected surprises, and countless reasons to smile. 🌈"></p>
+    <p class="soft">Forget all the worries for a moment. It's time to begin a beautiful new journey! 🌷</p>
+    <button class="btn" data-go="page2">Let's Start Our Magical Journey 💗</button>
+  </div>
+</section>
+
+<section id="page2" class="page">
+  <button class="back" data-go="page1">⬅ Back</button>
+  <div class="card">
+    <div class="hero">💌</div>
+    <h2>A Letter From My Heart</h2>
+    <p class="type" data-text="Read slowly... every line here is just for you. 🫶"></p>
+    <p class="msg">🌧️ Last year wasn't always easy for you. You faced situations that tested your patience, strength, and smile.</p>
+    <p class="msg">🌟 But look at you! You're still here, still shining, and still carrying that beautiful smile.</p>
+    <p class="msg">🌈 This year, I wish every tear turns into laughter, every worry turns into peace, and every little dream finds its way to reality.</p>
+    <p class="msg">💃 May your days be filled with unexpected happiness, beautiful memories, endless love, and surprises that make your heart dance.</p>
+    <p class="msg">🫂 On the heavy days, you don't have to act strong. You can just be you, and that is more than enough.</p>
+    <p class="msg">🌻 You bring so much warmth to people without even noticing. I notice.</p>
+    <p class="msg">😊 And one more thing... never stop smiling! Your smile is genuinely one of the most beautiful things ever. 🥹❤️</p>
+    <h3>Tap each one 👇</h3>
+    <div class="notes">
+      <button class="note" data-msg="You are stronger than you think 💪">🌸</button>
+      <button class="note" data-msg="Good things are coming your way 🍀">🦋</button>
+      <button class="note" data-msg="Lucky to have a friend like you 💝">⭐</button>
+      <button class="note" data-msg="More silly memories this year 🤪">🎈</button>
+    </div>
+    <button class="btn" id="unlock">Unlock Your Surprise 🎁</button>
+    <p class="small">We'll try to email your friend when you tap this 💌</p>
+  </div>
+</section>
+
+<section id="page3" class="page">
+  <button class="back" data-go="page2">⬅ Back</button>
+  <div class="card">
+    <div class="orbit"><span class="hero">🎀</span><em>🎆</em><em>💝</em><em>🌟</em></div>
+    <h1>Hey Smilyyy! 😍💕</h1>
+    <h2>You just unlocked the INFINITE HAPPINESS PACK!</h2>
+    <p id="email-status" class="small" aria-live="polite"></p>
+    <p class="type" data-text="Congratulations! From now on, get ready for random surprises, unexpected happiness, silly conversations, beautiful memories, and unlimited reasons to smile. 🎉"></p>
+    <p class="msg">And listen, don't ever feel shy or hesitate to ask me for anything. Whether it's a tiny little thing, a big problem, a random conversation, or just someone to listen to you... 👂</p>
+    <p class="big">I'M ALWAYS HERE FOR YOU! 🫂❤️</p>
+    <p class="msg">🌌 Your smile deserves the whole universe, so never let anything steal it!</p>
+    <h3>Your pack includes 🎟️</h3>
+    <div class="pack">
+      <span>🥰 Unlimited happiness</span><span>🍦 Random joyful dates with 🎁 Unexpected presents</span><span>👂 Free listening, forever</span><span>😂 Unlimited silly jokes</span><span>💕 Lifetime supply of care and attention</span><span>🌈 Happiness even on your worst days</span>
+    </div>
+    <p id="reason" class="soft" aria-live="polite">Need a reason to smile? 👇</p>
+    <button class="btn" id="smile">Give Me a Reason 🌼</button>
+    <button class="btn alt" id="again">More Fireworks 🎇</button>
+  </div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
